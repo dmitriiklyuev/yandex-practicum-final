@@ -1,0 +1,15 @@
+# 1. Файлы с секретами
+.env
+.env.*
+
+# 2. Python временные файлы
+__pycache__/
+*.pyc
+
+# 3. Виртуальное окружение
+venv/
+.venv/
+
+# 4. Jupyter временные файлы
+.ipynb_checkpoints/
+my_venv/
